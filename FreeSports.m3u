@@ -94,5 +94,9 @@ https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadi
 https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="beIN XTRA",beIN SPORTS XTRA (1080p)
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra1.qa@SD" tvg-logo="https://i.imgur.com/O9lTxQA.png" group-title="beIN XTRA",beIN Sports Xtra 1 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra2.qa@SD" tvg-logo="https://i.imgur.com/08Y2CW1.png" group-title="beIN XTRA",beIN Sports Xtra 2 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us@SD" tvg-logo="https://i.imgur.com/V562tpO.png" group-title="beIN XTRA",beIN SPORTS XTRA en Espanol (1080p)
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
